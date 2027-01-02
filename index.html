@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ActiCheck - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="index.html">ActiCheck</a>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products &amp; Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="hero">
+      <h1>Kontrollo perputhshmerine e perberesve aktiv</h1>
+      <p>ActiCheck te ndihmon te verifikosh kombinimet mes acideve, retinoideve dhe serumeve para se t'i perdoresh ne rutinen tende te perditshme.</p>
+      <a class="btn-primary" href="products.html">Fillo kontrollin</a>
+    </section>
+
+    <section class="slider-section">
+      <h2>Shembuj te rutines</h2>
+      <div class="slider-box">
+        <img id="slider-img" src="img1.jpg" alt="Shembull i rutines skincare">
+      </div>
+      <div class="slider-controls">
+        <button id="prev-btn" type="button">Prapa</button>
+        <button id="next-btn" type="button">Para</button>
+      </div>
+    </section>
+
+    <section class="legend-section">
+      <h2>Cka ofron platforma</h2>
+      <div class="cards-row">
+        <article class="card">
+          <h3>Profilizimi i lekures</h3>
+          <p>Nis me nje quiz te shkurter per te percaktuar tipin dhe ndjeshmerine e lekures.</p>
+        </article>
+        <article class="card">
+          <h3>Katalogu i perberesve</h3>
+          <p>Shfleto aktivet kryesore dhe shih ne cilen pjese te dites rekomandohen.</p>
+        </article>
+        <article class="card">
+          <h3>Kontrolli i konflikteve</h3>
+          <p>Zbulo menjehere nese dy produkte shkojne bashke apo krijojne rrezik irritimi.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>ActiCheck</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+<section class="legend-section">
+      <h2>1. Quiz i profilit te lekures</h2>
+      <form id="skin-quiz">
+        <label for="skin-type">Tipi i lekures:</label>
+        <select id="skin-type">
+          <option value="normale">Normale</option>
+          <option value="yndyrshme">E yndyrshme</option>
+          <option value="thate">E thate</option>
+          <option value="kombinuar">E kombinuar</option>
+        </select>
+
+        <label for="skin-sensitivity">Ndjeshmeria:</label>
+        <select id="skin-sensitivity">
+          <option value="ulet">E ulet</option>
+          <option value="mesme">Mesatare</option>
+          <option value="larte">E larte</option>
+        </select>
+
+        <label for="skin-goal">Objektivi kryesor:</label>
+        <select id="skin-goal">
+          <option value="barrier">Ruajtja e barrieres dhe hidratimi</option>
+          <option value="acne">Pastrimi i poreve dhe balancimi i sebumit</option>
+          <option value="tone">Njehsimi i tonit dhe njollave</option>
+          <option value="antiage">Tekstura dhe anti-age</option>
+        </select>
+
+        <label for="active-experience">Pervoja me aktive te forta:</label>
+        <select id="active-experience">
+          <option value="fillestar">Fillestar (vetem bazat)</option>
+          <option value="mesatar">Mesatar (1-2 aktive ne jave)</option>
+          <option value="avancuar">I avancuar (rutine e konsoliduar)</option>
+        </select>
+
+        <label for="spf-habit">Perdorimi i SPF-s ne mengjes:</label>
+        <select id="spf-habit">
+          <option value="po">Po, cdo dite</option>
+          <option value="nganjehere">Rralle / vetem ne diell te fort</option>
+          <option value="jo">Jo</option>
+        </select>
+
+        <button class="btn-primary" type="submit">Gjenero profilin</button>
+      </form>
+      <div id="quiz-result"></div>
+    </section>

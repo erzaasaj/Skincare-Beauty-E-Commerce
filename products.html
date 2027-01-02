@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ActiCheck - Products &amp; Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="index.html">ActiCheck</a>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products &amp; Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="hero">
+      <h1>Produktet dhe Kontrolli</h1>
+      <p>Zgjidh profilin e lekures hap pas hapi, shfleto katalogun e perberesve aktiv dhe verifiko perputhshmerine para aplikimit.</p>
+    </section>
+
+    <section class="legend-section quiz-wizard" id="quizSection">
+      <div class="wizard-header">
+        <span class="badge" id="stepCounter">Pyetja 1 nga 8</span>
+        <h2>1. Quiz i profilit te lekures</h2>
+        <h3 id="stepQuestion">Cili eshte tipi yt i lekures?</h3>
+        <p id="stepHint" class="muted">Zgjedh nje opsion per te vazhduar.</p>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill" style="width: 12.5%;"></div>
+        </div>
+      </div>
+
+      <div id="stepOptions" class="wizard-options"></div>
+
+      <div class="wizard-actions">
+        <button type="button" class="btn-secondary" id="prevStepBtn" disabled>Mbrapa</button>
+        <button type="button" class="btn-primary" id="nextStepBtn">Vazhdo</button>
+      </div>
+
+      <div id="generateRoutineBox" class="generate-box hidden">
+        <p>Te gjitha 8 pyetjet u plotesuan. Gati per planin tend?</p>
+        <button type="button" class="btn-primary" id="generateRoutineBtn">Gjenero rutinen tende</button>
+      </div>
+
+      <div id="routineOutput" class="routine-output hidden" aria-live="polite"></div>
+    </section>
+
+    <section class="legend-section">
+      <h2>2. Kontrolluesi i konflikteve</h2>
+      <div class="checker-box">
+        <select id="active-1">
+          <option value="retinol">Retinol</option>
+          <option value="vitc">Vitamin C</option>
+          <option value="aha">Acid Glikolik (AHA)</option>
+          <option value="bha">Acid Salicilik (BHA)</option>
+          <option value="niacinamide">Niacinamide</option>
+          <option value="hyaluronic">Acid Hialuronik</option>
+          <option value="azelaic">Acid Azelaik</option>
+        </select>
+
+        <select id="active-2">
+          <option value="aha">Acid Glikolik (AHA)</option>
+          <option value="retinol">Retinol</option>
+          <option value="vitc">Vitamin C</option>
+          <option value="bha">Acid Salicilik (BHA)</option>
+          <option value="niacinamide">Niacinamide</option>
+          <option value="hyaluronic">Acid Hialuronik</option>
+          <option value="azelaic">Acid Azelaik</option>
+        </select>
+
+        <button id="check-btn" class="btn-primary" type="button">Kontrollo</button>
+      </div>
+      <p id="check-result"></p>
+    </section>
+
+    <section class="legend-section">
+      <h2>3. Katalogu i perberesve aktiv</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Perberesi</th>
+            <th>Funksioni kryesor</th>
+            <th>Koha e rekomanduar</th>
+            <th>Tipi i lekures</th>
+            <th>Shmange me</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Retinol</td>
+            <td>Riperteritje qelizore dhe anti-age</td>
+            <td>Mbremje</td>
+            <td>Normale, e kombinuar, e yndyrshme</td>
+            <td>AHA, BHA (ne te njejten nate)</td>
+          </tr>
+          <tr>
+            <td>Vitamin C</td>
+            <td>Antioksidant dhe shkelqim</td>
+            <td>Mengjes</td>
+            <td>Te gjitha tipet</td>
+            <td>Retinol, AHA, BHA (ne te njejten kohe)</td>
+          </tr>
+          <tr>
+            <td>Acid Glikolik (AHA)</td>
+            <td>Eksfolim i siperfaqes</td>
+            <td>Mbremje</td>
+            <td>Normale, e thate, me njolla</td>
+            <td>Retinol, BHA</td>
+          </tr>
+          <tr>
+            <td>Acid Salicilik (BHA)</td>
+            <td>Pastrim i thelle i poreve</td>
+            <td>Mbremje</td>
+            <td>E yndyrshme, e kombinuar</td>
+            <td>Retinol, AHA</td>
+          </tr>
+          <tr>
+            <td>Acid Azelaik</td>
+            <td>Skuqje, akne dhe njehsim i tonit</td>
+            <td>Mengjes / Mbremje</td>
+            <td>Te gjitha, edhe e ndjeshme</td>
+            <td>Kujdes me Retinol dhe AHA</td>
+          </tr>
+          <tr>
+            <td>Niacinamide</td>
+            <td>Balancim dhe qetesim i barrieres</td>
+            <td>Mengjes / Mbremje</td>
+            <td>Te gjitha tipet</td>
+            <td>Nuk ka konflikte kryesore</td>
+          </tr>
+          <tr>
+            <td>Acid Hialuronik</td>
+            <td>Hidratim i thelle</td>
+            <td>Mengjes / Mbremje</td>
+            <td>Te gjitha tipet</td>
+            <td>Nuk ka konflikte kryesore</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>ActiCheck</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

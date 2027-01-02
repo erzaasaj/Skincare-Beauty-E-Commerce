@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ActiCheck - Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="logo" href="index.html">ActiCheck</a>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products &amp; Quiz</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="hero">
+      <h1>Paneli i Administrimit</h1>
+      <p>Menaxho perberesit aktiv, rregullat e perputhshmerise dhe shenimet e katalogut per ActiCheck.</p>
+    </section>
+
+    <section class="legend-section">
+      <h2>Permbledhje e shpejte</h2>
+      <div class="cards-row">
+        <article class="card">
+          <h3>Aktive te regjistruara</h3>
+          <p id="admin-count">7</p>
+        </article>
+        <article class="card">
+          <h3>Kombinime te kuqe</h3>
+          <p>3</p>
+        </article>
+        <article class="card">
+          <h3>Statusi i ruajtjes</h3>
+          <p>LocalStorage (lokal)</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="legend-section">
+      <h2>Shto perberes te ri</h2>
+      <form id="admin-add-form">
+        <label for="ing-name">Emri i perberesit:</label>
+        <input id="ing-name" type="text" placeholder="p.sh. Acid Mandelik" required>
+
+        <label for="ing-role">Funksioni kryesor:</label>
+        <input id="ing-role" type="text" placeholder="p.sh. Eksfolim i bute" required>
+
+        <label for="ing-time">Koha e rekomanduar:</label>
+        <select id="ing-time">
+          <option value="Mengjes">Mengjes</option>
+          <option value="Mbremje">Mbremje</option>
+          <option value="Mengjes / Mbremje">Mengjes / Mbremje</option>
+        </select>
+
+        <label for="ing-risk">Niveli i rrezikut:</label>
+        <select id="ing-risk">
+          <option value="E gjelber">E gjelber</option>
+          <option value="E verdhe">E verdhe</option>
+          <option value="E kuqe">E kuqe</option>
+        </select>
+
+        <button class="btn-primary" type="submit">Ruaj perberesin</button>
+      </form>
+      <p id="admin-msg" class="ok-msg"></p>
+    </section>
+
+    <section class="legend-section">
+      <h2>Lista e shtuar nga Admin</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Perberesi</th>
+            <th>Funksioni</th>
+            <th>Koha</th>
+            <th>Rreziku</th>
+            <th>Veprimi</th>
+          </tr>
+        </thead>
+        <tbody id="admin-table-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>ActiCheck</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
